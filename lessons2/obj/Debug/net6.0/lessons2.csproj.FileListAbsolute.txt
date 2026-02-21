@@ -1,0 +1,14 @@
+C:\Users\remze\source\repos\lessons2\lessons2\bin\Debug\net6.0\lessons2.exe
+C:\Users\remze\source\repos\lessons2\lessons2\bin\Debug\net6.0\lessons2.deps.json
+C:\Users\remze\source\repos\lessons2\lessons2\bin\Debug\net6.0\lessons2.runtimeconfig.json
+C:\Users\remze\source\repos\lessons2\lessons2\bin\Debug\net6.0\lessons2.dll
+C:\Users\remze\source\repos\lessons2\lessons2\bin\Debug\net6.0\lessons2.pdb
+C:\Users\remze\source\repos\lessons2\lessons2\obj\Debug\net6.0\lessons2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\remze\source\repos\lessons2\lessons2\obj\Debug\net6.0\lessons2.AssemblyInfoInputs.cache
+C:\Users\remze\source\repos\lessons2\lessons2\obj\Debug\net6.0\lessons2.AssemblyInfo.cs
+C:\Users\remze\source\repos\lessons2\lessons2\obj\Debug\net6.0\lessons2.csproj.CoreCompileInputs.cache
+C:\Users\remze\source\repos\lessons2\lessons2\obj\Debug\net6.0\lessons2.dll
+C:\Users\remze\source\repos\lessons2\lessons2\obj\Debug\net6.0\refint\lessons2.dll
+C:\Users\remze\source\repos\lessons2\lessons2\obj\Debug\net6.0\lessons2.pdb
+C:\Users\remze\source\repos\lessons2\lessons2\obj\Debug\net6.0\lessons2.genruntimeconfig.cache
+C:\Users\remze\source\repos\lessons2\lessons2\obj\Debug\net6.0\ref\lessons2.dll
